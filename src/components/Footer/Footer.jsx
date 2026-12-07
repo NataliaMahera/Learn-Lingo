@@ -17,14 +17,6 @@ const Footer = () => {
             LearnLingo
           </p>
         </Link>
-        | Developed by
-        <Link
-          className="font-semibold"
-          to="https://github.com/NataliaMahera"
-          target="_blank"
-        >
-          Natalia Mahera
-        </Link>
       </div>
     </footer>
   );

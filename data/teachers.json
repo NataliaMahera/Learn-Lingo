@@ -1,0 +1,432 @@
+{
+  "teachers": [
+    {
+      "name": "Jane",
+      "surname": "Smith",
+      "avatar_url": "https://randomuser.me/api/portraits/women/44.jpg",
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "levels": [
+        "A1 Beginner",
+        "A2 Elementary",
+        "B1 Intermediate"
+      ],
+      "rating": 4.8,
+      "price_per_hour": 30,
+      "lessons_done": 1098,
+      "lesson_info": "Lessons are structured to cover grammar, vocabulary, and practical usage of the language.",
+      "conditions": [
+        "Welcomes both adult learners and teenagers (13 years and above).",
+        "Provides personalized study plans."
+      ],
+      "experience": "Jane is an experienced and dedicated language teacher specializing in English and Spanish. She has a passion for helping students build confidence in speaking.",
+      "reviews": [
+        {
+          "reviewer_name": "Frank",
+          "reviewer_rating": 5,
+          "comment": "Great teacher, very patient and clear explanations."
+        },
+        {
+          "reviewer_name": "Eve",
+          "reviewer_rating": 4,
+          "comment": "Lessons are well structured and fun."
+        }
+      ]
+    },
+    {
+      "name": "Lukas",
+      "surname": "Becker",
+      "avatar_url": "https://randomuser.me/api/portraits/men/32.jpg",
+      "languages": [
+        "German",
+        "English"
+      ],
+      "levels": [
+        "A1 Beginner",
+        "A2 Elementary",
+        "B1 Intermediate",
+        "B2 Upper-Intermediate"
+      ],
+      "rating": 4.9,
+      "price_per_hour": 28,
+      "lessons_done": 1321,
+      "lesson_info": "Each lesson combines conversation practice with targeted grammar drills.",
+      "conditions": [
+        "Welcomes both adult learners and teenagers (13 years and above).",
+        "Provides personalized study plans."
+      ],
+      "experience": "Lukas has taught German to adults for eight years and prepares students for Goethe-Institut exams.",
+      "reviews": [
+        {
+          "reviewer_name": "Eve",
+          "reviewer_rating": 4,
+          "comment": "Lessons are well structured and fun."
+        },
+        {
+          "reviewer_name": "Mia",
+          "reviewer_rating": 5,
+          "comment": "I finally feel confident speaking."
+        }
+      ]
+    },
+    {
+      "name": "Sophie",
+      "surname": "Martin",
+      "avatar_url": "https://randomuser.me/api/portraits/women/65.jpg",
+      "languages": [
+        "French"
+      ],
+      "levels": [
+        "A1 Beginner",
+        "A2 Elementary",
+        "B1 Intermediate",
+        "B2 Upper-Intermediate",
+        "C1 Advanced"
+      ],
+      "rating": 4.7,
+      "price_per_hour": 27,
+      "lessons_done": 987,
+      "lesson_info": "Lessons focus on pronunciation, listening and everyday French.",
+      "conditions": [
+        "Welcomes both adult learners and teenagers (13 years and above).",
+        "Provides personalized study plans."
+      ],
+      "experience": "Sophie is a native French speaker from Lyon who loves teaching through songs, films and real-life dialogues.",
+      "reviews": [
+        {
+          "reviewer_name": "Mia",
+          "reviewer_rating": 5,
+          "comment": "I finally feel confident speaking."
+        },
+        {
+          "reviewer_name": "Tom",
+          "reviewer_rating": 4,
+          "comment": "Very flexible schedule and useful homework."
+        }
+      ]
+    },
+    {
+      "name": "Marco",
+      "surname": "Rossi",
+      "avatar_url": "https://randomuser.me/api/portraits/men/45.jpg",
+      "languages": [
+        "Italian",
+        "English"
+      ],
+      "levels": [
+        "A1 Beginner",
+        "A2 Elementary",
+        "B1 Intermediate"
+      ],
+      "rating": 4.6,
+      "price_per_hour": 25,
+      "lessons_done": 764,
+      "lesson_info": "Short themed lessons built around travel, food and culture.",
+      "conditions": [
+        "Welcomes both adult learners and teenagers (13 years and above).",
+        "Provides personalized study plans."
+      ],
+      "experience": "Marco runs relaxed conversation-first lessons and adapts each course to the student's goals.",
+      "reviews": [
+        {
+          "reviewer_name": "Tom",
+          "reviewer_rating": 4,
+          "comment": "Very flexible schedule and useful homework."
+        },
+        {
+          "reviewer_name": "Lea",
+          "reviewer_rating": 5,
+          "comment": "Highly recommend, I passed my exam thanks to these lessons."
+        }
+      ]
+    },
+    {
+      "name": "Olena",
+      "surname": "Kovalenko",
+      "avatar_url": "https://randomuser.me/api/portraits/women/23.jpg",
+      "languages": [
+        "Ukrainian",
+        "English",
+        "Polish"
+      ],
+      "levels": [
+        "A1 Beginner",
+        "A2 Elementary",
+        "B1 Intermediate",
+        "B2 Upper-Intermediate"
+      ],
+      "rating": 5.0,
+      "price_per_hour": 26,
+      "lessons_done": 1145,
+      "lesson_info": "Lessons combine speaking practice with clear explanations of grammar.",
+      "conditions": [
+        "Welcomes both adult learners and teenagers (13 years and above).",
+        "Provides personalized study plans."
+      ],
+      "experience": "Olena helps newcomers learn Ukrainian and Polish quickly, with a strong focus on speaking from the first lesson.",
+      "reviews": [
+        {
+          "reviewer_name": "Lea",
+          "reviewer_rating": 5,
+          "comment": "Highly recommend, I passed my exam thanks to these lessons."
+        },
+        {
+          "reviewer_name": "Frank",
+          "reviewer_rating": 5,
+          "comment": "Great teacher, very patient and clear explanations."
+        }
+      ]
+    },
+    {
+      "name": "Carlos",
+      "surname": "Garcia",
+      "avatar_url": "https://randomuser.me/api/portraits/men/22.jpg",
+      "languages": [
+        "Spanish"
+      ],
+      "levels": [
+        "A1 Beginner",
+        "A2 Elementary",
+        "B1 Intermediate",
+        "B2 Upper-Intermediate",
+        "C1 Advanced",
+        "C2 Proficient"
+      ],
+      "rating": 4.8,
+      "price_per_hour": 32,
+      "lessons_done": 1540,
+      "lesson_info": "Lessons are tailored for business Spanish and exam preparation.",
+      "conditions": [
+        "Welcomes both adult learners and teenagers (13 years and above).",
+        "Provides personalized study plans."
+      ],
+      "experience": "Carlos is a certified DELE examiner with ten years of experience teaching Spanish online.",
+      "reviews": [
+        {
+          "reviewer_name": "Frank",
+          "reviewer_rating": 5,
+          "comment": "Great teacher, very patient and clear explanations."
+        },
+        {
+          "reviewer_name": "Eve",
+          "reviewer_rating": 4,
+          "comment": "Lessons are well structured and fun."
+        }
+      ]
+    },
+    {
+      "name": "Yuki",
+      "surname": "Tanaka",
+      "avatar_url": "https://randomuser.me/api/portraits/women/50.jpg",
+      "languages": [
+        "Japanese",
+        "English"
+      ],
+      "levels": [
+        "A1 Beginner",
+        "A2 Elementary",
+        "B1 Intermediate"
+      ],
+      "rating": 4.9,
+      "price_per_hour": 35,
+      "lessons_done": 880,
+      "lesson_info": "Lessons cover hiragana, katakana and conversational Japanese step by step.",
+      "conditions": [
+        "Welcomes both adult learners and teenagers (13 years and above).",
+        "Provides personalized study plans."
+      ],
+      "experience": "Yuki makes Japanese approachable for beginners and prepares students for the JLPT N5–N3.",
+      "reviews": [
+        {
+          "reviewer_name": "Eve",
+          "reviewer_rating": 4,
+          "comment": "Lessons are well structured and fun."
+        },
+        {
+          "reviewer_name": "Mia",
+          "reviewer_rating": 5,
+          "comment": "I finally feel confident speaking."
+        }
+      ]
+    },
+    {
+      "name": "Anna",
+      "surname": "Nowak",
+      "avatar_url": "https://randomuser.me/api/portraits/women/12.jpg",
+      "languages": [
+        "Polish",
+        "German"
+      ],
+      "levels": [
+        "A1 Beginner",
+        "A2 Elementary",
+        "B1 Intermediate",
+        "B2 Upper-Intermediate"
+      ],
+      "rating": 4.7,
+      "price_per_hour": 24,
+      "lessons_done": 690,
+      "lesson_info": "Practical lessons built around situations from everyday life in Poland.",
+      "conditions": [
+        "Welcomes both adult learners and teenagers (13 years and above).",
+        "Provides personalized study plans."
+      ],
+      "experience": "Anna teaches Polish to expats and international students and loves explaining tricky grammar simply.",
+      "reviews": [
+        {
+          "reviewer_name": "Mia",
+          "reviewer_rating": 5,
+          "comment": "I finally feel confident speaking."
+        },
+        {
+          "reviewer_name": "Tom",
+          "reviewer_rating": 4,
+          "comment": "Very flexible schedule and useful homework."
+        }
+      ]
+    },
+    {
+      "name": "Daniel",
+      "surname": "Brown",
+      "avatar_url": "https://randomuser.me/api/portraits/men/76.jpg",
+      "languages": [
+        "English"
+      ],
+      "levels": [
+        "B1 Intermediate",
+        "B2 Upper-Intermediate",
+        "C1 Advanced",
+        "C2 Proficient"
+      ],
+      "rating": 4.9,
+      "price_per_hour": 34,
+      "lessons_done": 2034,
+      "lesson_info": "Lessons focus on fluency, presentations and professional communication.",
+      "conditions": [
+        "Welcomes both adult learners and teenagers (13 years and above).",
+        "Provides personalized study plans."
+      ],
+      "experience": "Daniel is a former IELTS examiner who coaches professionals in business English and interview skills.",
+      "reviews": [
+        {
+          "reviewer_name": "Tom",
+          "reviewer_rating": 4,
+          "comment": "Very flexible schedule and useful homework."
+        },
+        {
+          "reviewer_name": "Lea",
+          "reviewer_rating": 5,
+          "comment": "Highly recommend, I passed my exam thanks to these lessons."
+        }
+      ]
+    },
+    {
+      "name": "Mei",
+      "surname": "Chen",
+      "avatar_url": "https://randomuser.me/api/portraits/women/33.jpg",
+      "languages": [
+        "Mandarin Chinese",
+        "English"
+      ],
+      "levels": [
+        "A1 Beginner",
+        "A2 Elementary",
+        "B1 Intermediate"
+      ],
+      "rating": 4.8,
+      "price_per_hour": 33,
+      "lessons_done": 812,
+      "lesson_info": "Lessons build tones, characters and speaking confidence together.",
+      "conditions": [
+        "Welcomes both adult learners and teenagers (13 years and above).",
+        "Provides personalized study plans."
+      ],
+      "experience": "Mei teaches Mandarin with a mix of conversation, character practice and HSK preparation.",
+      "reviews": [
+        {
+          "reviewer_name": "Lea",
+          "reviewer_rating": 5,
+          "comment": "Highly recommend, I passed my exam thanks to these lessons."
+        },
+        {
+          "reviewer_name": "Frank",
+          "reviewer_rating": 5,
+          "comment": "Great teacher, very patient and clear explanations."
+        }
+      ]
+    },
+    {
+      "name": "Pierre",
+      "surname": "Dubois",
+      "avatar_url": "https://randomuser.me/api/portraits/men/11.jpg",
+      "languages": [
+        "French",
+        "English"
+      ],
+      "levels": [
+        "B1 Intermediate",
+        "B2 Upper-Intermediate",
+        "C1 Advanced"
+      ],
+      "rating": 4.6,
+      "price_per_hour": 29,
+      "lessons_done": 655,
+      "lesson_info": "Lessons are discussion-based, using news articles and podcasts.",
+      "conditions": [
+        "Welcomes both adult learners and teenagers (13 years and above).",
+        "Provides personalized study plans."
+      ],
+      "experience": "Pierre helps intermediate learners break through the plateau with immersive conversation lessons.",
+      "reviews": [
+        {
+          "reviewer_name": "Frank",
+          "reviewer_rating": 5,
+          "comment": "Great teacher, very patient and clear explanations."
+        },
+        {
+          "reviewer_name": "Eve",
+          "reviewer_rating": 4,
+          "comment": "Lessons are well structured and fun."
+        }
+      ]
+    },
+    {
+      "name": "Isabel",
+      "surname": "Santos",
+      "avatar_url": "https://randomuser.me/api/portraits/women/90.jpg",
+      "languages": [
+        "Portuguese",
+        "Spanish"
+      ],
+      "levels": [
+        "A1 Beginner",
+        "A2 Elementary",
+        "B1 Intermediate",
+        "B2 Upper-Intermediate"
+      ],
+      "rating": 4.9,
+      "price_per_hour": 27,
+      "lessons_done": 940,
+      "lesson_info": "Lessons combine Brazilian and European Portuguese with cultural context.",
+      "conditions": [
+        "Welcomes both adult learners and teenagers (13 years and above).",
+        "Provides personalized study plans."
+      ],
+      "experience": "Isabel is a native speaker from Porto who has taught Portuguese online to students from over 30 countries.",
+      "reviews": [
+        {
+          "reviewer_name": "Eve",
+          "reviewer_rating": 4,
+          "comment": "Lessons are well structured and fun."
+        },
+        {
+          "reviewer_name": "Mia",
+          "reviewer_rating": 5,
+          "comment": "I finally feel confident speaking."
+        }
+      ]
+    }
+  ]
+}
